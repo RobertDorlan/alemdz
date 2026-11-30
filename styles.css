@@ -1582,6 +1582,14 @@ img {
   line-height: 1.48;
 }
 
+.editorial-hero__lead--about p {
+  margin: 0;
+}
+
+.editorial-hero__lead--about p + p {
+  margin-top: 1em;
+}
+
 .editorial-hero__left--intro .editorial-hero__actions {
   margin-top: 30px;
 }
@@ -2232,6 +2240,81 @@ img {
   color: var(--color-ink);
 }
 
+.booking-cta--connect {
+  padding-inline: clamp(24px, 6vw, 96px);
+}
+
+.booking-cta--connect h2 {
+  max-width: 1080px;
+  font-size: clamp(3rem, 5.5vw, 5.8rem);
+  line-height: 0.98;
+}
+
+.booking-cta__intro {
+  max-width: 900px;
+  margin: 36px auto 0;
+  display: grid;
+  gap: 16px;
+}
+
+.booking-cta__intro p {
+  margin: 0;
+  color: var(--color-dark-gray);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.booking-cta__prompt {
+  margin: clamp(48px, 6vw, 72px) auto 28px;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.booking-cta__options {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.booking-cta__option {
+  min-height: 220px;
+  padding: 34px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--color-ink);
+  background: rgba(252, 250, 247, 0.58);
+  border: 1px solid rgba(205, 176, 172, 0.72);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.booking-cta__option:hover,
+.booking-cta__option:focus-visible {
+  transform: translateY(-4px);
+  background: var(--color-warm-white);
+  box-shadow: 0 18px 34px rgba(29, 27, 26, 0.08);
+}
+
+.booking-cta__option h3 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2vw, 2rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.booking-cta__option p {
+  margin: 0;
+  color: var(--color-dark-gray);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
 .site-footer__nav {
   margin: 30px 0 4px;
   display: flex;
@@ -2282,6 +2365,15 @@ img {
 
   .booking-cta {
     padding: 84px 24px;
+  }
+
+  .booking-cta__options {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-cta__option {
+    min-height: 0;
+    padding: 30px 26px;
   }
 
   .site-footer__nav {

@@ -25,7 +25,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=20261124-17" />
+  <link rel="stylesheet" href="styles.css?v=20261130-19" />
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -37,7 +37,6 @@
   <header class="site-header site-header--home">
     <div class="site-header__inner site-header__inner--home">
       <a class="brand brand--home" href="index.html" aria-label="AM.byalee — Ir a la página de inicio">
-        <img class="brand--home__logo" src="images/am-logo-menu.webp?v=20261124-2" alt="" width="600" height="363" decoding="async" />
         <span class="brand--home__text">
           <span>AM.byalee</span>
           <small>Alejandra Mendoza</small>
@@ -86,9 +85,14 @@
       <div class="editorial-hero__left editorial-hero__left--intro">
         <p class="about__eyebrow" data-i18n="home.about_eyebrow">LA PERSONA DETRÁS DE ByAlemdz</p>
         <h1 id="about-title" class="editorial-hero__title" data-i18n="home.about_title">Acerca de mí</h1>
-        <p class="editorial-hero__lead" data-i18n="home.about_lead">
-          María Alejandra Mendoza — Estilista Profesional, Tricóloga y Licenciada en Comunicación Social.
-        </p>
+        <div class="editorial-hero__lead editorial-hero__lead--about">
+          <p data-i18n="home.about_lead">
+            Con una amplia trayectoria en el mundo de la peluquería, me especializo en áreas fundamentales del cuidado capilar como alisados, colorimetría y corte, con especial atención a la salud de la fibra capilar y el cuero cabelludo.
+          </p>
+          <p data-i18n="home.about_protocol">
+            De mi experiencia nace Protocolo AM, un método propio basado en el diagnóstico y la personalización. Porque cada cabello tiene características y necesidades diferentes, y merece un cuidado diseñado especialmente para él.
+          </p>
+        </div>
         <div class="editorial-hero__actions">
           <a class="editorial-hero__primary" href="bookings.html" data-i18n="serv.cta">Reservar cita</a>
           <a class="about__link editorial-hero__link" href="mi-historia.html" data-i18n="home.about_link">Conoce mi historia →</a>
@@ -109,7 +113,7 @@
         <span data-i18n="home.trust_protocol">protocolo de cuidado capilar</span>
       </div>
       <div class="trust-strip__item">
-        <strong>1:1</strong>
+        <strong data-i18n="home.trust_recommendations">Recomendaciones</strong>
         <span data-i18n="home.trust_personal">atención completamente personalizada</span>
       </div>
     </section>
@@ -129,18 +133,34 @@
 
     <section class="circles" aria-labelledby="circles-title">
       <p class="circles__eyebrow" data-i18n="home.explore_eyebrow">Descubre</p>
-      <h2 id="circles-title" class="circles__title" data-i18n="home.explore_new">Una experiencia pensada para ti</h2>
+      <h2 id="circles-title" class="circles__title" data-i18n="home.explore_new">Una experiencia pensada en ti</h2>
       <p class="circles__subtitle" data-i18n="home.explore_sub">
-        Elige un área para conocer más sobre mi trabajo y mis servicios.
+        Elige un área para conocer más sobre mí.
       </p>
 
       <ul class="circles__grid">
+        <li class="circle-item">
+          <a class="circle-link" href="mi-historia.html">
+            <span class="circle">
+              <span class="circle__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="42" height="42" focusable="false">
+                  <path d="M4.5 5.5c2.7-.8 5.1-.4 7.5 1.2v12c-2.4-1.6-4.8-2-7.5-1.2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                  <path d="M19.5 5.5c-2.7-.8-5.1-.4-7.5 1.2v12c2.4-1.6 4.8-2 7.5-1.2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </span>
+            <span class="circle__caption" data-i18n="nav.mihistoria">Mi historia</span>
+            <span class="circle__description" data-i18n="home.card_story">Trayectoria, pasión y evolución profesional.</span>
+            <span class="circle__action" data-i18n="home.discover">Descubrir</span>
+          </a>
+        </li>
+
         <li class="circle-item">
           <a class="circle-link" href="journalist-photo.html">
             <span class="circle">
               <span class="circle__icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="42" height="42" focusable="false">
-                  <path d="M4 8.5h3l1.4-2h7.2L17 8.5h3a0 0 0 0 1 0 0v9.5a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 18z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                  <path d="M4 8.5h3l1.4-2h7.2L17 8.5h3v9.5a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 18z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
                   <circle cx="12" cy="13" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4" />
                 </svg>
               </span>
@@ -152,33 +172,18 @@
         </li>
 
         <li class="circle-item">
-          <a class="circle-link" href="tips-de-belleza.html">
+          <a class="circle-link" href="servicios-y-precios.html">
             <span class="circle">
               <span class="circle__icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="42" height="42" focusable="false">
-                  <path d="M11 3l1.7 5.3L18 10l-5.3 1.7L11 17l-1.7-5.3L4 10l5.3-1.7z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
-                  <path d="M17.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z" fill="currentColor" />
+                  <circle cx="7" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <circle cx="7" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M9 8.4L19 3.5M9 15.6L19 20.5M9.1 8.8L14.3 12l-5.2 3.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </span>
             </span>
-            <span class="circle__caption" data-i18n="nav.belleza">Belleza &amp; Tips</span>
-            <span class="circle__description" data-i18n="home.card_beauty">Consejos para cuidar tu cabello cada día.</span>
-            <span class="circle__action" data-i18n="home.discover">Descubrir</span>
-          </a>
-        </li>
-
-        <li class="circle-item">
-          <a class="circle-link" href="head-spa.html">
-            <span class="circle">
-              <span class="circle__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="42" height="42" focusable="false">
-                  <path d="M12 3.2c3.2 4 5 6.4 5 9a5 5 0 0 1-10 0c0-2.6 1.8-5 5-9z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
-                  <path d="M12 15.5c-1.4 0-2.4-1-2.6-2.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-                </svg>
-              </span>
-            </span>
-            <span class="circle__caption" data-i18n="nav.headspa">Head Spa</span>
-            <span class="circle__description" data-i18n="home.card_headspa">Bienestar, relajación y cuidado capilar.</span>
+            <span class="circle__caption" data-i18n="home.card_chair_title">En mi silla</span>
+            <span class="circle__description" data-i18n="home.card_chair">Servicios, técnica y cuidado profesional.</span>
             <span class="circle__action" data-i18n="home.discover">Descubrir</span>
           </a>
         </li>
@@ -197,55 +202,47 @@
           <span>AM</span>
           <div>
             <h3 data-i18n="home.pillar_protocol">Protocolo propio</h3>
-            <p data-i18n="home.pillar_protocol_text">Cuidado especial para alisados, pensado para proteger la integridad del cabello.</p>
+            <p data-i18n="home.pillar_protocol_text">Nace de entender que cada cabello es diferente. Cada cabello necesita un tratamiento único.</p>
           </div>
         </article>
         <article>
-          <span>TC</span>
+          <span>360°</span>
           <div>
-            <h3 data-i18n="home.pillar_health">Salud capilar</h3>
-            <p data-i18n="home.pillar_health_text">La tricología guía cada decisión para cuidar el cuero cabelludo y prevenir afecciones.</p>
+            <h3 data-i18n="home.pillar_health">En mi silla</h3>
+            <p data-i18n="home.pillar_health_text">Cada persona que se sienta en mi silla tiene una historia que contar. Un espacio para escuchar, conocer y descubrir lo que hay detrás de cada persona.</p>
           </div>
         </article>
         <article>
-          <span>1:1</span>
+          <span>REC.</span>
           <div>
-            <h3 data-i18n="home.pillar_personal">Atención personalizada</h3>
-            <p data-i18n="home.pillar_personal_text">Escucha, comunicación profesional y un plan adaptado a cada persona.</p>
+            <h3 data-i18n="home.pillar_personal">Recomendaciones</h3>
+            <p data-i18n="home.pillar_personal_text">Emprendimientos, talentos y nuevas experiencias. Nace de la curiosidad por descubrir y compartir todo aquello que merece ser conocido: personas, emprendimientos, lugares, servicios y oportunidades que forman parte de nuestra comunidad en Irlanda, más allá de la belleza.</p>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="about about--story" aria-labelledby="story-title">
-      <div class="about--story__heading">
-        <p class="section-eyebrow" data-i18n="home.story_eyebrow">Trayectoria profesional</p>
-        <h2 id="story-title" data-i18n="home.story_title">Experiencia que se transforma en cuidado.</h2>
+    <section class="booking-cta booking-cta--connect" aria-labelledby="booking-title">
+      <h2 id="booking-title" data-i18n="home.booking_title">Tu próxima experiencia comienza aquí</h2>
+      <div class="booking-cta__intro">
+        <p data-i18n="home.booking_text">Hay muchas formas de conectar. Puedes venir a vivir una experiencia de cuidado y belleza, descubrir algo nuevo o compartir conmigo ese proyecto, talento o emprendimiento que merece ser conocido.</p>
+        <p data-i18n="home.booking_text_secondary">Desde una cita personal hasta una idea hecha a mano, un pequeño negocio o una gran iniciativa. Aquí hay espacio para descubrir, conectar y dar visibilidad a lo que nace con pasión.</p>
       </div>
-      <div class="about__inner">
-        <p class="about__text">
-          Con una trayectoria de 23 años en el mundo de la peluquería, inicié mi
-          carrera a los 16 años y me he especializado en todas las áreas
-          fundamentales del cuidado capilar. Soy experta en alisado, colorimetría y
-          corte, con un profundo conocimiento de cómo respetar la fibra capilar y
-          mantener tanto el cabello como el cuero cabelludo en perfecto estado de
-          salud.
-        </p>
-        <p class="about__text">
-          Como tricóloga, priorizo la salud del cuero cabelludo y aplico mi protocolo
-          de cuidado «AM» para proteger la integridad del cabello. Mi formación en
-          Comunicación Social me permite acompañar cada servicio con una escucha
-          profesional, cercana y completamente personalizada.
-        </p>
+      <h3 class="booking-cta__prompt" data-i18n="home.booking_prompt">¿Qué te gustaría compartir o vivir?</h3>
+      <div class="booking-cta__options">
+        <a class="booking-cta__option" href="bookings.html">
+          <h3 data-i18n="home.booking_experience_title">Reserva tu experiencia</h3>
+          <p data-i18n="home.booking_experience_text">Tu próximo momento de cuidado, belleza y bienestar comienza aquí.</p>
+        </a>
+        <a class="booking-cta__option" href="https://wa.me/353873923809?text=Hola%2C%20quiero%20mostrarte%20mi%20proyecto." target="_blank" rel="noopener noreferrer">
+          <h3 data-i18n="home.booking_project_title">Muestra tu proyecto</h3>
+          <p data-i18n="home.booking_project_text">Si tienes un negocio, emprendimiento, talento o algo que haces con tus manos, quiero conocerlo.</p>
+        </a>
+        <a class="booking-cta__option" href="https://wa.me/353873923809?text=Hola%2C%20quiero%20contarte%20mi%20historia." target="_blank" rel="noopener noreferrer">
+          <h3 data-i18n="home.booking_connect_title">Conectemos</h3>
+          <p data-i18n="home.booking_connect_text">Cuéntame tu historia. Siempre hay algo nuevo por descubrir.</p>
+        </a>
       </div>
-      <a class="about--story__link" href="mi-historia.html" data-i18n="home.story_link">Conocer mi trayectoria</a>
-    </section>
-
-    <section class="booking-cta" aria-labelledby="booking-title">
-      <p class="section-eyebrow" data-i18n="home.booking_eyebrow">Tu próxima experiencia</p>
-      <h2 id="booking-title" data-i18n="home.booking_title">Tu cabello merece una atención completamente personalizada.</h2>
-      <p data-i18n="home.booking_text">Conversemos sobre lo que tu cabello necesita y encontremos el servicio adecuado para ti.</p>
-      <a class="booking-cta__button" href="bookings.html" data-i18n="serv.cta">Reservar cita</a>
     </section>
   </main>
 
@@ -306,6 +303,6 @@
   </script>
 
   <script src="script.js?v=20261123-3" defer></script>
-  <script src="i18n.js?v=20261124-14" defer></script>
+  <script src="i18n.js?v=20261130-19" defer></script>
 </body>
 </html>
