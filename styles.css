@@ -1567,16 +1567,23 @@ img {
 
 .editorial-hero__mark {
   width: min(100%, 560px);
+  height: 124px;
+  min-height: 124px;
   margin: 0 0 clamp(22px, 2.4vw, 32px);
   display: flex;
+  align-items: center;
   justify-content: center;
-  flex: 0 0 auto;
+  flex: 0 0 124px;
+  overflow: visible;
 }
 
 .editorial-hero__mark img {
-  width: clamp(150px, 13vw, 205px);
-  height: auto;
+  width: auto;
+  max-width: 205px;
+  height: 124px;
   display: block;
+  flex: none;
+  object-fit: contain;
   filter: drop-shadow(0 8px 18px rgba(87, 65, 42, 0.15));
 }
 
