@@ -2062,6 +2062,7 @@ img {
   padding: 42px 34px 34px;
   align-items: flex-start;
   justify-content: flex-start;
+  text-align: left;
   gap: 0;
   overflow: hidden;
 }
