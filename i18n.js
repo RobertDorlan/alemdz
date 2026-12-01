@@ -55,7 +55,7 @@
     "home.card_trichology": "Scalp health and prevention.",
     "home.card_headspa": "Wellbeing, relaxation and hair care.",
     "home.card_chair_title": "In my chair",
-    "home.card_chair": "Services, technique and professional care.",
+    "home.card_chair": "360° beyond my chair<br>Interviews",
     "home.discover": "Discover",
     "home.care_eyebrow": "My approach to care",
     "home.care_title": "Beauty begins at the root.",
